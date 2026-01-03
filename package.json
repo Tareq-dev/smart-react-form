@@ -1,5 +1,5 @@
 {
-  "name": "react-smart-form",
+  "name": "smart-react-form",
   "version": "0.1.0",
   "description": "Lightweight React form hook with validators, file support, and smart reset functions",
   "main": "src/index.js",
@@ -28,9 +28,9 @@
     "url": "git+https://github.com/tareq-dev/smart-react-form.git"
   },
   "bugs": {
-    "url": "https://github.com/tareq-dev/react-smart-form/issues"
+    "url": "https://github.com/tareq-dev/smart-react-form/issues"
   },
-  "homepage": "https://github.com/tareq-dev/react-smart-form#readme",
+  "homepage": "https://github.com/tareq-dev/smart-react-form#readme",
   "devDependencies": {
     "vite": "^7.3.0"
   }
